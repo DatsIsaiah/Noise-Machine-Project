@@ -1,0 +1,952 @@
+{
+  "rain": {
+    "id": "rain",
+    "name": "Rain",
+    "icon": "assets/icons/rain.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "rain_1",
+        "name": "Rain 1",
+        "path": "assets/sounds/rain/rain_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "rain_2",
+        "name": "Rain 2",
+        "path": "assets/sounds/rain/rain_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "rain_3",
+        "name": "Rain 3",
+        "path": "assets/sounds/rain/rain_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "rain_4",
+        "name": "Rain 4",
+        "path": "assets/sounds/rain/rain_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "rain_5",
+        "name": "Rain 5",
+        "path": "assets/sounds/rain/rain_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "wind": {
+    "id": "wind",
+    "name": "Wind",
+    "icon": "assets/icons/wind.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "wind_1",
+        "name": "Wind 1",
+        "path": "assets/sounds/wind/wind_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "wind_2",
+        "name": "Wind 2",
+        "path": "assets/sounds/wind/wind_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "wind_3",
+        "name": "Wind 3",
+        "path": "assets/sounds/wind/wind_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "wind_4",
+        "name": "Wind 4",
+        "path": "assets/sounds/wind/wind_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "wind_5",
+        "name": "Wind 5",
+        "path": "assets/sounds/wind/wind_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "thunder": {
+    "id": "thunder",
+    "name": "Thunder",
+    "icon": "assets/icons/thunder.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "thunder_1",
+        "name": "Thunder 1",
+        "path": "assets/sounds/thunder/thunder_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "thunder_2",
+        "name": "Thunder 2",
+        "path": "assets/sounds/thunder/thunder_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "thunder_3",
+        "name": "Thunder 3",
+        "path": "assets/sounds/thunder/thunder_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "thunder_4",
+        "name": "Thunder 4",
+        "path": "assets/sounds/thunder/thunder_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "thunder_5",
+        "name": "Thunder 5",
+        "path": "assets/sounds/thunder/thunder_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "fire": {
+    "id": "fire",
+    "name": "Fire",
+    "icon": "assets/icons/fire.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "fire_1",
+        "name": "Fire 1",
+        "path": "assets/sounds/fire/fire_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fire_2",
+        "name": "Fire 2",
+        "path": "assets/sounds/fire/fire_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fire_3",
+        "name": "Fire 3",
+        "path": "assets/sounds/fire/fire_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fire_4",
+        "name": "Fire 4",
+        "path": "assets/sounds/fire/fire_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fire_5",
+        "name": "Fire 5",
+        "path": "assets/sounds/fire/fire_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "river": {
+    "id": "river",
+    "name": "River",
+    "icon": "assets/icons/river.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "river_1",
+        "name": "River 1",
+        "path": "assets/sounds/river/river_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "river_2",
+        "name": "River 2",
+        "path": "assets/sounds/river/river_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "river_3",
+        "name": "River 3",
+        "path": "assets/sounds/river/river_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "river_4",
+        "name": "River 4",
+        "path": "assets/sounds/river/river_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "river_5",
+        "name": "River 5",
+        "path": "assets/sounds/river/river_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "ocean": {
+    "id": "ocean",
+    "name": "Ocean",
+    "icon": "assets/icons/ocean.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "ocean_1",
+        "name": "Ocean 1",
+        "path": "assets/sounds/ocean/ocean_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ocean_2",
+        "name": "Ocean 2",
+        "path": "assets/sounds/ocean/ocean_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ocean_3",
+        "name": "Ocean 3",
+        "path": "assets/sounds/ocean/ocean_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ocean_4",
+        "name": "Ocean 4",
+        "path": "assets/sounds/ocean/ocean_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ocean_5",
+        "name": "Ocean 5",
+        "path": "assets/sounds/ocean/ocean_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "forest": {
+    "id": "forest",
+    "name": "Forest",
+    "icon": "assets/icons/forest.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "forest_1",
+        "name": "Forest 1",
+        "path": "assets/sounds/forest/forest_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_2",
+        "name": "Forest 2",
+        "path": "assets/sounds/forest/forest_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_3",
+        "name": "Forest 3",
+        "path": "assets/sounds/forest/forest_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_4",
+        "name": "Forest 4",
+        "path": "assets/sounds/forest/forest_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_5",
+        "name": "Forest 5",
+        "path": "assets/sounds/forest/forest_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "city": {
+    "id": "city",
+    "name": "City",
+    "icon": "assets/icons/city.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "city_1",
+        "name": "City 1",
+        "path": "assets/sounds/city/city_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "city_2",
+        "name": "City 2",
+        "path": "assets/sounds/city/city_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "city_3",
+        "name": "City 3",
+        "path": "assets/sounds/city/city_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "city_4",
+        "name": "City 4",
+        "path": "assets/sounds/city/city_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "city_5",
+        "name": "City 5",
+        "path": "assets/sounds/city/city_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "subway": {
+    "id": "subway",
+    "name": "Subway",
+    "icon": "assets/icons/subway.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "subway_1",
+        "name": "Subway 1",
+        "path": "assets/sounds/subway/subway_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "subway_2",
+        "name": "Subway 2",
+        "path": "assets/sounds/subway/subway_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "subway_3",
+        "name": "Subway 3",
+        "path": "assets/sounds/subway/subway_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "subway_4",
+        "name": "Subway 4",
+        "path": "assets/sounds/subway/subway_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "subway_5",
+        "name": "Subway 5",
+        "path": "assets/sounds/subway/subway_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "airplane": {
+    "id": "airplane",
+    "name": "Airplane Cabin",
+    "icon": "assets/icons/airplane.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "airplane_1",
+        "name": "Airplane Cabin 1",
+        "path": "assets/sounds/airplane/airplane_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "airplane_2",
+        "name": "Airplane Cabin 2",
+        "path": "assets/sounds/airplane/airplane_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "airplane_3",
+        "name": "Airplane Cabin 3",
+        "path": "assets/sounds/airplane/airplane_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "airplane_4",
+        "name": "Airplane Cabin 4",
+        "path": "assets/sounds/airplane/airplane_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "airplane_5",
+        "name": "Airplane Cabin 5",
+        "path": "assets/sounds/airplane/airplane_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "cafe": {
+    "id": "cafe",
+    "name": "Cafe",
+    "icon": "assets/icons/cafe.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "cafe_1",
+        "name": "Cafe 1",
+        "path": "assets/sounds/cafe/cafe_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "cafe_2",
+        "name": "Cafe 2",
+        "path": "assets/sounds/cafe/cafe_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "cafe_3",
+        "name": "Cafe 3",
+        "path": "assets/sounds/cafe/cafe_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "cafe_4",
+        "name": "Cafe 4",
+        "path": "assets/sounds/cafe/cafe_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "cafe_5",
+        "name": "Cafe 5",
+        "path": "assets/sounds/cafe/cafe_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "library": {
+    "id": "library",
+    "name": "Library",
+    "icon": "assets/icons/library.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "library_1",
+        "name": "Library 1",
+        "path": "assets/sounds/library/library_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "library_2",
+        "name": "Library 2",
+        "path": "assets/sounds/library/library_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "library_3",
+        "name": "Library 3",
+        "path": "assets/sounds/library/library_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "library_4",
+        "name": "Library 4",
+        "path": "assets/sounds/library/library_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "library_5",
+        "name": "Library 5",
+        "path": "assets/sounds/library/library_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "snow": {
+    "id": "snow",
+    "name": "Snowstorm",
+    "icon": "assets/icons/snow.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "snow_1",
+        "name": "Snowstorm 1",
+        "path": "assets/sounds/snow/snow_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "snow_2",
+        "name": "Snowstorm 2",
+        "path": "assets/sounds/snow/snow_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "snow_3",
+        "name": "Snowstorm 3",
+        "path": "assets/sounds/snow/snow_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "snow_4",
+        "name": "Snowstorm 4",
+        "path": "assets/sounds/snow/snow_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "snow_5",
+        "name": "Snowstorm 5",
+        "path": "assets/sounds/snow/snow_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "frogs": {
+    "id": "frogs",
+    "name": "Night Frogs",
+    "icon": "assets/icons/frogs.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "frogs_1",
+        "name": "Night Frogs 1",
+        "path": "assets/sounds/frogs/frogs_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "frogs_2",
+        "name": "Night Frogs 2",
+        "path": "assets/sounds/frogs/frogs_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "frogs_3",
+        "name": "Night Frogs 3",
+        "path": "assets/sounds/frogs/frogs_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "frogs_4",
+        "name": "Night Frogs 4",
+        "path": "assets/sounds/frogs/frogs_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "frogs_5",
+        "name": "Night Frogs 5",
+        "path": "assets/sounds/frogs/frogs_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "crickets": {
+    "id": "crickets",
+    "name": "Crickets",
+    "icon": "assets/icons/crickets.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "crickets_1",
+        "name": "Crickets 1",
+        "path": "assets/sounds/crickets/crickets_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "crickets_2",
+        "name": "Crickets 2",
+        "path": "assets/sounds/crickets/crickets_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "crickets_3",
+        "name": "Crickets 3",
+        "path": "assets/sounds/crickets/crickets_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "crickets_4",
+        "name": "Crickets 4",
+        "path": "assets/sounds/crickets/crickets_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "crickets_5",
+        "name": "Crickets 5",
+        "path": "assets/sounds/crickets/crickets_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "meadow": {
+    "id": "meadow",
+    "name": "Meadow",
+    "icon": "assets/icons/meadow.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "meadow_1",
+        "name": "Meadow 1",
+        "path": "assets/sounds/meadow/meadow_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "meadow_2",
+        "name": "Meadow 2",
+        "path": "assets/sounds/meadow/meadow_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "meadow_3",
+        "name": "Meadow 3",
+        "path": "assets/sounds/meadow/meadow_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "meadow_4",
+        "name": "Meadow 4",
+        "path": "assets/sounds/meadow/meadow_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "meadow_5",
+        "name": "Meadow 5",
+        "path": "assets/sounds/meadow/meadow_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "jungle": {
+    "id": "jungle",
+    "name": "Jungle",
+    "icon": "assets/icons/jungle.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "jungle_1",
+        "name": "Jungle 1",
+        "path": "assets/sounds/jungle/jungle_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "jungle_2",
+        "name": "Jungle 2",
+        "path": "assets/sounds/jungle/jungle_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "jungle_3",
+        "name": "Jungle 3",
+        "path": "assets/sounds/jungle/jungle_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "jungle_4",
+        "name": "Jungle 4",
+        "path": "assets/sounds/jungle/jungle_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "jungle_5",
+        "name": "Jungle 5",
+        "path": "assets/sounds/jungle/jungle_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "space": {
+    "id": "space",
+    "name": "Space Drone",
+    "icon": "assets/icons/space.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "space_1",
+        "name": "Space Drone 1",
+        "path": "assets/sounds/space/space_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "space_2",
+        "name": "Space Drone 2",
+        "path": "assets/sounds/space/space_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "space_3",
+        "name": "Space Drone 3",
+        "path": "assets/sounds/space/space_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "space_4",
+        "name": "Space Drone 4",
+        "path": "assets/sounds/space/space_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "space_5",
+        "name": "Space Drone 5",
+        "path": "assets/sounds/space/space_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "brown": {
+    "id": "brown",
+    "name": "Brown Noise",
+    "icon": "assets/icons/brown.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "brown_1",
+        "name": "Brown Noise 1",
+        "path": "assets/sounds/brown/brown_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "brown_2",
+        "name": "Brown Noise 2",
+        "path": "assets/sounds/brown/brown_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "brown_3",
+        "name": "Brown Noise 3",
+        "path": "assets/sounds/brown/brown_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "brown_4",
+        "name": "Brown Noise 4",
+        "path": "assets/sounds/brown/brown_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "brown_5",
+        "name": "Brown Noise 5",
+        "path": "assets/sounds/brown/brown_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "pink": {
+    "id": "pink",
+    "name": "Pink Noise",
+    "icon": "assets/icons/pink.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "pink_1",
+        "name": "Pink Noise 1",
+        "path": "assets/sounds/pink/pink_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "pink_2",
+        "name": "Pink Noise 2",
+        "path": "assets/sounds/pink/pink_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "pink_3",
+        "name": "Pink Noise 3",
+        "path": "assets/sounds/pink/pink_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "pink_4",
+        "name": "Pink Noise 4",
+        "path": "assets/sounds/pink/pink_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "pink_5",
+        "name": "Pink Noise 5",
+        "path": "assets/sounds/pink/pink_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "fan": {
+    "id": "fan",
+    "name": "Fan",
+    "icon": "assets/icons/fan.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "fan_1",
+        "name": "Fan 1",
+        "path": "assets/sounds/fan/fan_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fan_2",
+        "name": "Fan 2",
+        "path": "assets/sounds/fan/fan_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fan_3",
+        "name": "Fan 3",
+        "path": "assets/sounds/fan/fan_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fan_4",
+        "name": "Fan 4",
+        "path": "assets/sounds/fan/fan_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "fan_5",
+        "name": "Fan 5",
+        "path": "assets/sounds/fan/fan_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "car": {
+    "id": "car",
+    "name": "Car Cabin",
+    "icon": "assets/icons/car.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "car_1",
+        "name": "Car Cabin 1",
+        "path": "assets/sounds/car/car_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "car_2",
+        "name": "Car Cabin 2",
+        "path": "assets/sounds/car/car_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "car_3",
+        "name": "Car Cabin 3",
+        "path": "assets/sounds/car/car_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "car_4",
+        "name": "Car Cabin 4",
+        "path": "assets/sounds/car/car_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "car_5",
+        "name": "Car Cabin 5",
+        "path": "assets/sounds/car/car_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "forest_night": {
+    "id": "forest_night",
+    "name": "Forest Night",
+    "icon": "assets/icons/forest_night.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "forest_night_1",
+        "name": "Forest Night 1",
+        "path": "assets/sounds/forest_night/forest_night_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_night_2",
+        "name": "Forest Night 2",
+        "path": "assets/sounds/forest_night/forest_night_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_night_3",
+        "name": "Forest Night 3",
+        "path": "assets/sounds/forest_night/forest_night_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_night_4",
+        "name": "Forest Night 4",
+        "path": "assets/sounds/forest_night/forest_night_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "forest_night_5",
+        "name": "Forest Night 5",
+        "path": "assets/sounds/forest_night/forest_night_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "seaside": {
+    "id": "seaside",
+    "name": "Seaside Cliff",
+    "icon": "assets/icons/seaside.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "seaside_1",
+        "name": "Seaside Cliff 1",
+        "path": "assets/sounds/seaside/seaside_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "seaside_2",
+        "name": "Seaside Cliff 2",
+        "path": "assets/sounds/seaside/seaside_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "seaside_3",
+        "name": "Seaside Cliff 3",
+        "path": "assets/sounds/seaside/seaside_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "seaside_4",
+        "name": "Seaside Cliff 4",
+        "path": "assets/sounds/seaside/seaside_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "seaside_5",
+        "name": "Seaside Cliff 5",
+        "path": "assets/sounds/seaside/seaside_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  },
+  "ice": {
+    "id": "ice",
+    "name": "Ice Crackle",
+    "icon": "assets/icons/ice.png",
+    "tags": [],
+    "variations": [
+      {
+        "id": "ice_1",
+        "name": "Ice Crackle 1",
+        "path": "assets/sounds/ice/ice_1.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ice_2",
+        "name": "Ice Crackle 2",
+        "path": "assets/sounds/ice/ice_2.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ice_3",
+        "name": "Ice Crackle 3",
+        "path": "assets/sounds/ice/ice_3.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ice_4",
+        "name": "Ice Crackle 4",
+        "path": "assets/sounds/ice/ice_4.wav",
+        "gain_db": 0.0
+      },
+      {
+        "id": "ice_5",
+        "name": "Ice Crackle 5",
+        "path": "assets/sounds/ice/ice_5.wav",
+        "gain_db": 0.0
+      }
+    ]
+  }
+}
